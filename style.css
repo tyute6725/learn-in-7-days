@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #F9FAFB;
+  color: #111827;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: rgba(29, 78, 216, 0.95);
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+/* NAV LINKS */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 4px;
+  transition: 0.3s;
+}
+
+/* Hover effect (except button) */
+.nav-links li:not(:last-child) a:hover {
+  color: #E0F2FE;
+}
+
+.nav-links li:not(:last-child) a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #22C55E;
+  transition: 0.3s;
+}
+
+.nav-links li:not(:last-child) a:hover::after {
+  width: 100%;
+}
+
+/* NAV BUTTON (NO HOVER) */
+.nav-btn {
+  background: #22C55E;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  background: linear-gradient(135deg, #1D4ED8, #38BDF8);
+  padding: 90px 20px;
+  color: white;
+}
+
+.hero-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 520px;
+}
+
+.hero-text h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 44px;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  line-height: 1.7;
+}
+
+.tagline {
+  display: inline-block;
+  margin-top: 15px;
+  color: #E0F2FE;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* ================= SECTIONS ================= */
+.section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+.alt-bg {
+  background: #EEF2FF;
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 40px;
+}
+
+/* ================= EXAM SECTION ================= */
+.exam-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.exam-box {
+  flex: 1;
+}
+
+.exam-box ul {
+  list-style: none;
+}
+
+.exam-box li {
+  margin-bottom: 12px;
+}
+
+/* GIF SIDE */
+.exam-gif {
+  flex: 1;
+  text-align: center;
+}
+
+.exam-gif img {
+  max-width: 320px;
+  width: 100%;
+}
+
+/* ================= GRID ================= */
+.grid-4, .grid-3 {
+  display: grid;
+  gap: 25px;
+}
+
+.grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* ================= CARD ================= */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.icon {
+  font-size: 30px;
+  color: #1D4ED8;
+  margin-bottom: 10px;
+}
+
+/* ================= BADGE ================= */
+.badge {
+  background: #22C55E;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* ================= PULSE ================= */
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(34,197,94,.4); }
+  70% { box-shadow: 0 0 0 12px rgba(34,197,94,0); }
+}
+
+/* ================= SUPPORT ================= */
+.support-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.support-form input,
+.support-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #CBD5E1;
+}
+
+.support-form button {
+  background: #1D4ED8;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #1D4ED8;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero-grid,
+  .exam-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
